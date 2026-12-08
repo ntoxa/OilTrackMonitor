@@ -1,0 +1,19 @@
+{
+  "api_base_url": "https://sunp-api.qoldau.kz",
+  "threshold_hours": 1,
+  "timeout_seconds": 15,
+  "tokens": [
+    {
+      "name": "Объект 1",
+      "token": "ВСТАВЬТЕ_BEARER_TOKEN_1"
+    },
+    {
+      "name": "Объект 2",
+      "token": "ВСТАВЬТЕ_BEARER_TOKEN_2"
+    }
+  ],
+  "telegram": {
+    "bot_token": "ВСТАВЬТЕ_ТОКЕН_TELEGRAM_БОТА",
+    "chat_id": "ВСТАВЬТЕ_CHAT_ID"
+  }
+}
